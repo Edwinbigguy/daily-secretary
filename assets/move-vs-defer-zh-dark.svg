@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" width="1280" height="440" role="img" aria-label="挪走会删掉原条目；顺延保留原条目并标 [~]">
+  <rect width="1280" height="440" fill="#0B1220"/>
+  <g font-family="Inter, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Helvetica, Arial, sans-serif">
+    <text x="48" y="52" font-size="30" font-weight="700" fill="#F1F5F9">挪走 ≠ 顺延</text>
+    <text x="48" y="84" font-size="16" fill="#8CA0B8">同一个请求，两种记录。唯一的区别是：原条目还在不在。</text>
+    <g transform="translate(48, 118)">
+      <rect x="0" y="0" width="560" height="230" rx="12" fill="#111C2E" stroke="#1E2C42"/>
+      <text x="28" y="42" font-size="17" font-weight="700" fill="#F1F5F9">挪走</text>
+      <text x="28" y="66" font-size="13.5" fill="#8CA0B8">「改到明天」——这件事根本没发生</text>
+      <text x="28" y="104" font-size="12" fill="#5A6E8A" letter-spacing="0.6">周一 14</text>
+      <text x="302" y="104" font-size="12" fill="#5A6E8A" letter-spacing="0.6">周二 15</text>
+      <rect x="28" y="114" width="230" height="56" rx="6" fill="#0B1220" stroke="#24344C" stroke-dasharray="4 4"/>
+      <text x="44" y="148" font-size="13" fill="#5A6E8A" font-style="italic">条目已删除</text>
+      <rect x="302" y="114" width="230" height="56" rx="6" fill="#0B1220" stroke="#24344C"/>
+      <text x="318" y="148" font-size="13" fill="#C7D2E0">修 Q3 报表</text>
+      <line x1="262" y1="142" x2="292" y2="142" stroke="#5A6E8A" stroke-width="1.5"/>
+      <path d="M286 137 L293 142 L286 147" fill="none" stroke="#5A6E8A" stroke-width="1.5"/>
+      <text x="28" y="204" font-size="12.5" fill="#8CA0B8">没留下任何痕迹。这一格是干净的。</text>
+    </g>
+    <g transform="translate(672, 118)">
+      <rect x="0" y="0" width="560" height="230" rx="12" fill="#111C2E" stroke="#1E2C42"/>
+      <text x="28" y="42" font-size="17" font-weight="700" fill="#F1F5F9">顺延</text>
+      <text x="28" y="66" font-size="13.5" fill="#8CA0B8">「没干完，明天接着弄」——已经花掉半天</text>
+      <text x="28" y="104" font-size="12" fill="#5A6E8A" letter-spacing="0.6">周一 14</text>
+      <text x="302" y="104" font-size="12" fill="#5A6E8A" letter-spacing="0.6">周二 15</text>
+      <rect x="28" y="114" width="230" height="56" rx="6" fill="#2A2118" stroke="#7C5A22"/>
+      <text x="44" y="148" font-size="13" fill="#FBBF6E">[~] 修 Q3 报表</text>
+      <rect x="302" y="114" width="230" height="56" rx="6" fill="#0B1220" stroke="#24344C"/>
+      <text x="318" y="148" font-size="13" fill="#C7D2E0">修 Q3 报表</text>
+      <line x1="262" y1="142" x2="292" y2="142" stroke="#5A6E8A" stroke-width="1.5"/>
+      <path d="M286 137 L293 142 L286 147" fill="none" stroke="#5A6E8A" stroke-width="1.5"/>
+      <text x="28" y="204" font-size="12.5" fill="#8CA0B8">留下痕迹。周五顺着这一列往下看，拖延是看得见的。</text>
+    </g>
+    <text x="48" y="398" font-size="14.5" fill="#8CA0B8">一列里连着三个 <tspan font-family="'SF Mono', 'Cascadia Mono', Consolas, 'Courier New', monospace" fill="#FBBF6E">[~]</tspan> 不是噪音——那是这一周在告诉你，产能去哪了。</text>
+  </g>
+</svg>

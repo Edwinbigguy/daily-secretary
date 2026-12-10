@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 620" width="1280" height="620" role="img" aria-label="左边是一段对话，右边是它改动的那两格">
+  <rect width="1280" height="620" fill="#0B1220"/>
+  <g font-family="Inter, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Helvetica, Arial, sans-serif">
+    <text x="48" y="52" font-size="12" letter-spacing="3" fill="#8CA0B8">用起来是什么样</text>
+    <text x="48" y="104" font-size="32" font-weight="700" fill="#F1F5F9" letter-spacing="-0.6">你说话，它落笔，文件替你记得。</text>
+    <text x="48" y="138" font-size="16" fill="#8CA0B8">没有表单，没有新 app，没有要盯的仪表盘。那张表本身就是界面。</text>
+    <g transform="translate(48, 168)">
+      <rect x="0" y="0" width="568" height="400" rx="12" fill="#111C2E" stroke="#1E2C42"/>
+      <circle cx="31" cy="68" r="3" fill="#8CA0B8"/>
+      <text x="43" y="72" font-size="10.5" letter-spacing="1.4" fill="#8CA0B8">你</text>
+      <text x="30" y="96" font-size="13.5" fill="#C7D2E0">Q3 报表做完了。供应商一直没回，那件挪到明天。</text>
+      <circle cx="31" cy="136" r="3" fill="#7FA8EE"/>
+      <text x="43" y="140" font-size="10.5" letter-spacing="1.4" fill="#7FA8EE">秘书</text>
+      <text x="30" y="164" font-size="13.5" fill="#C7D2E0">Q3 标了 [x]。供应商那条挪到周二，不带符号——那天没开工，就不假装开过。</text>
+      <circle cx="31" cy="206" r="3" fill="#8CA0B8"/>
+      <text x="43" y="210" font-size="10.5" letter-spacing="1.4" fill="#8CA0B8">你</text>
+      <text x="30" y="234" font-size="13.5" fill="#C7D2E0">上周到底干成什么样？</text>
+      <circle cx="31" cy="274" r="3" fill="#7FA8EE"/>
+      <text x="43" y="278" font-size="10.5" letter-spacing="1.4" fill="#7FA8EE">秘书</text>
+      <text x="30" y="302" font-size="13.5" fill="#C7D2E0">排了五件，完成三件，两件顺延了两次。卡点在周三。</text>
+      <line x1="28" y1="340" x2="540" y2="340" stroke="#1E2C42"/>
+      <text x="28" y="372" font-size="12" fill="#5A6E8A">没有语法要学——那句话本身就是指令。</text>
+    </g>
+    <g transform="translate(664, 168)">
+      <rect x="0" y="0" width="568" height="400" rx="12" fill="#111C2E" stroke="#1E2C42"/>
+      <text x="28" y="40" font-size="11" letter-spacing="0.8" fill="#8CA0B8" font-family="'SF Mono', 'Cascadia Mono', Consolas, 'Courier New', monospace">ledger.xlsx  ·  Schedule</text>
+      <line x1="28" y1="58" x2="540" y2="58" stroke="#1E2C42"/>
+      <text x="28" y="100" font-size="12" fill="#5A6E8A" font-family="'SF Mono', 'Cascadia Mono', Consolas, 'Courier New', monospace">周一 14</text>
+      <text x="122" y="100" font-size="13" fill="#5EEAD4" font-family="'SF Mono', 'Cascadia Mono', Consolas, 'Courier New', monospace">[x] Q3 报表</text>
+      <text x="540" y="100" font-size="11" fill="#5A6E8A" text-anchor="end">标为完成</text>
+      <text x="28" y="174" font-size="12" fill="#5A6E8A" font-family="'SF Mono', 'Cascadia Mono', Consolas, 'Courier New', monospace">周一 14</text>
+      <text x="122" y="174" font-size="13" fill="#4C6079" font-family="'SF Mono', 'Cascadia Mono', Consolas, 'Courier New', monospace" text-decoration="line-through">催供应商回复</text>
+      <text x="540" y="174" font-size="11" fill="#5A6E8A" text-anchor="end">已挪出</text>
+      <text x="28" y="248" font-size="12" fill="#5A6E8A" font-family="'SF Mono', 'Cascadia Mono', Consolas, 'Courier New', monospace">周二 15</text>
+      <text x="122" y="248" font-size="13" fill="#C7D2E0" font-family="'SF Mono', 'Cascadia Mono', Consolas, 'Courier New', monospace">催供应商回复</text>
+      <text x="540" y="248" font-size="11" fill="#5A6E8A" text-anchor="end">写入，不带符号</text>
+      <rect x="28" y="296" width="512" height="54" rx="8" fill="#0E2A2A" stroke="#1E2C42"/>
+      <circle cx="52" cy="323" r="9" fill="none" stroke="#5EEAD4" stroke-width="1.4"/>
+      <path d="M47.5 323.5 L50.5 326.5 L56.5 319.5" fill="none" stroke="#5EEAD4" stroke-width="1.6" stroke-linecap="round"/>
+      <text x="74" y="326" font-size="12" fill="#8CA0B8">两格被改动。保存前都重读过、逐字比对过。</text>
+    </g>
+  </g>
+</svg>
