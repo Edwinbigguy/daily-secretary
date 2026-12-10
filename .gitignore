@@ -1,0 +1,24 @@
+# personal ledgers, never committed
+ledger.xlsx
+*.ledger.xlsx
+!assets/daily-secretary-ledger.xlsx
+
+# Excel lock files
+~$*.xlsx
+~$*.xls
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# scratch
+.tmp/
+*.tmp.xlsx
+probe-*.xlsx
+
+# os
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" width="1280" height="440" role="img" aria-label="Move deletes the old entry; defer keeps it and marks it partial">
+  <rect width="1280" height="440" fill="#FFFFFF"/>
+  <g font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="48" y="52" font-size="30" font-weight="700" fill="#0F172A">Move is not defer</text>
+    <text x="48" y="84" font-size="16" fill="#6B7280">Same request, two different records. The only difference is whether the old entry survives.</text>
+
+    <!-- MOVE -->
+    <g transform="translate(48, 118)">
+      <rect x="0" y="0" width="560" height="230" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <text x="28" y="42" font-size="17" font-weight="700" fill="#0F172A">MOVE</text>
+      <text x="28" y="66" font-size="13.5" fill="#6B7280">"push it to tomorrow" — the work never happened</text>
+
+      <text x="28" y="104" font-size="12" fill="#94A3B8" letter-spacing="0.6">MON 14</text>
+      <text x="302" y="104" font-size="12" fill="#94A3B8" letter-spacing="0.6">TUE 15</text>
+
+      <rect x="28" y="114" width="230" height="56" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-dasharray="4 4"/>
+      <text x="44" y="148" font-size="13" fill="#94A3B8" font-style="italic">entry removed</text>
+
+      <rect x="302" y="114" width="230" height="56" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <text x="318" y="148" font-size="13" fill="#1E293B">Fix Q3 report</text>
+
+      <line x1="262" y1="142" x2="292" y2="142" stroke="#94A3B8" stroke-width="1.5"/>
+      <path d="M286 137 L293 142 L286 147" fill="none" stroke="#94A3B8" stroke-width="1.5"/>
+
+      <text x="28" y="204" font-size="12.5" fill="#6B7280">No trace of a day spent. The cell is clean.</text>
+    </g>
+
+    <!-- DEFER -->
+    <g transform="translate(672, 118)">
+      <rect x="0" y="0" width="560" height="230" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <text x="28" y="42" font-size="17" font-weight="700" fill="#0F172A">DEFER</text>
+      <text x="28" y="66" font-size="13.5" fill="#6B7280">"didn't finish, continuing tomorrow" — half a day was spent</text>
+
+      <text x="28" y="104" font-size="12" fill="#94A3B8" letter-spacing="0.6">MON 14</text>
+      <text x="302" y="104" font-size="12" fill="#94A3B8" letter-spacing="0.6">TUE 15</text>
+
+      <rect x="28" y="114" width="230" height="56" rx="6" fill="#FFFBEB" stroke="#FCD34D"/>
+      <text x="44" y="148" font-size="13" fill="#B45309">[~] Fix Q3 report</text>
+
+      <rect x="302" y="114" width="230" height="56" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <text x="318" y="148" font-size="13" fill="#1E293B">Fix Q3 report</text>
+
+      <line x1="262" y1="142" x2="292" y2="142" stroke="#94A3B8" stroke-width="1.5"/>
+      <path d="M286 137 L293 142 L286 147" fill="none" stroke="#94A3B8" stroke-width="1.5"/>
+
+      <text x="28" y="204" font-size="12.5" fill="#6B7280">A trail. Read the column on Friday and the slip is visible.</text>
+    </g>
+
+    <text x="48" y="398" font-size="14.5" fill="#6B7280">Three <tspan font-family="'SF Mono', Consolas, monospace" fill="#B45309">[~]</tspan> down one column is not noise — it is the week telling you where the capacity went.</text>
+  </g>
+</svg>
